@@ -88,5 +88,3 @@ Gọi `n` là số mã mỗi bên và xem độ dài mã là hữu hạn cố đ
 | 1 | Hai bên đều có 3 đơn. Sao chép bên vận chuyển. | Hai bên đều có 3 đơn. Chuẩn hóa và sắp xếp hai bên. |
 | 2 | Xóa `DH9001` đầu tiên. Bản sao còn `[DH9002, DH9002]`. | Vị trí 1 đều là `DH9001`. |
 | 3 | Lần gặp `DH9001` thứ hai không còn mã để ghép. Trả về `False`. | Vị trí 2 là `DH9001` và `DH9002`. Trả về `False`. |
-
-*Ghi chú nguồn: Bản phân tích có sử dụng AI. Đề yêu cầu tự làm theo mức AI-0.*

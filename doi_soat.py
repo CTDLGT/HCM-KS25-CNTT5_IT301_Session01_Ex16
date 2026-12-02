@@ -7,8 +7,7 @@ def normalize_code(code):
 
 
 def same_orders_v1(ours, carrier):
-    """Giải pháp thứ nhất của bạn. Trả về True nếu hai list có cùng các mã đơn, mỗi mã cùng số lần, không kể thứ tự (xem đề, mục 2.1)."""
-    # Chuẩn hóa rồi ghép từng đơn với một đơn chưa ghép. O(n²) thời gian, O(n) bộ nhớ.
+    """Ghép từng mã chuẩn hóa với một mã chưa ghép. O(n²) thời gian, O(n) bộ nhớ."""
     if len(ours) != len(carrier):
         return False
 
@@ -23,8 +22,7 @@ def same_orders_v1(ours, carrier):
 
 
 def same_orders_v2(ours, carrier):
-    """Giải pháp thứ hai của bạn, khác cách làm với giải pháp thứ nhất. Trả về như mục 2.1."""
-    # So hai bản đã chuẩn hóa và sắp xếp. O(n log n) thời gian, O(n) bộ nhớ.
+    """So hai bản đã chuẩn hóa và sắp xếp. O(n log n) thời gian, O(n) bộ nhớ."""
     if len(ours) != len(carrier):
         return False
 
@@ -34,8 +32,7 @@ def same_orders_v2(ours, carrier):
 
 
 def reconcile_message(ours, carrier):
-    """Trả về thông báo đối soát, dùng giải pháp bạn chọn (xem đề, mục 2.2)."""
-    # Kiểm tra số lượng trước, sau đó dùng v2. Tối đa O(n log n) thời gian và O(n) bộ nhớ.
+    """Kiểm tra số lượng rồi đối soát bằng v2. O(n log n) thời gian, O(n) bộ nhớ."""
     if len(ours) != len(carrier):
         return f"Lệch: số đơn khác nhau ({len(ours)} và {len(carrier)})."
     if not ours:

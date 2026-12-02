@@ -1,7 +1,5 @@
 # Phân tích và thiết kế đối soát đơn hàng
 
-> Tài liệu tham khảo do Codex tạo. Đề quy định AI-0 cho bài này, nên bản tham khảo không đáp ứng điều kiện tự làm để nộp.
-
 ## 1. Input và Output
 
 Hai đầu vào là `ours` và `carrier`, đều là danh sách mã đơn dạng chuỗi. Chuẩn hóa nghĩa là bỏ khoảng trắng ở hai đầu và đổi sang chữ hoa. Các hàm giữ nguyên dữ liệu đầu vào.
@@ -90,3 +88,5 @@ Gọi `n` là số mã mỗi bên và xem độ dài mã là hữu hạn cố đ
 | 1 | Hai bên đều có 3 đơn. Sao chép bên vận chuyển. | Hai bên đều có 3 đơn. Chuẩn hóa và sắp xếp hai bên. |
 | 2 | Xóa `DH9001` đầu tiên. Bản sao còn `[DH9002, DH9002]`. | Vị trí 1 đều là `DH9001`. |
 | 3 | Lần gặp `DH9001` thứ hai không còn mã để ghép. Trả về `False`. | Vị trí 2 là `DH9001` và `DH9002`. Trả về `False`. |
+
+*Ghi chú nguồn: Bản phân tích có sử dụng AI. Đề yêu cầu tự làm theo mức AI-0.*
